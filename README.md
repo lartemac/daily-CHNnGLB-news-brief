@@ -31,7 +31,7 @@
 ## 往期简报归档 · Daily Archive
 
 每日推送完成后自动归档至 [`archive/`](./archive/) 目录（按 `YYYY-MM-DD/zh.md` 与 `YYYY-MM-DD/en.md` 存放）：
-- 最新一期样刊：[`archive/2026-12-11/zh.md`](./archive/2026-12-11/zh.md) ｜ [`archive/2026-12-11/en.md`](./archive/2026-12-11/en.md)
+- 第一期样刊：[`archive/2026-12-11/zh.md`](./archive/2026-12-11/zh.md) ｜ [`archive/2026-12-11/en.md`](./archive/2026-12-11/en.md)
 
 ---
 
